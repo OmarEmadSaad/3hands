@@ -12,14 +12,6 @@
             </tr>
         </thead>
         <tbody>
-            {{-- Example user data. Replace with your actual data source --}}
-            @php
-                $users = [
-                    ['name' => 'Alice Smith', 'email' => 'alice@example.com'],
-                    ['name' => 'Bob Johnson', 'email' => 'bob@example.com'],
-                    ['name' => 'Charlie Brown', 'email' => 'charlie@example.com'],
-                ];
-            @endphp
             @foreach($users as $user)
             <tr class="hover:bg-gray-200 dark:hover:bg-gray-700">
                 <td class="border px-4 py-2 user-name">{{ $user['name'] }}</td>
